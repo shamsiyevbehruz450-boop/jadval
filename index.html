@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Campaigns</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f1f1f1;
+        }
+
+        .status {
+            padding: 5px 10px;
+            border-radius: 20px;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .pending { background-color: #f44336; }
+        .paid { background-color: #4caf50; }
+        .paused { background-color: #00bcd4; }
+        .active { background-color: #ffc107; }
+        .closed { background-color: #2196f3; }
+
+        .icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .twitter { background-color: #1DA1F2; }
+        .facebook { background-color: #1877F2; }
+        .github { background-color: #333; }
+        .youtube { background-color: #FF0000; }
+        .google { background-color: #F4B400; }
+
+        .client-country {
+            font-size: 0.9em;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Campaign</th>
+                <th>Client</th>
+                <th>Project</th>
+                <th>Status</th>
+                <th>Budget</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><span class="icon twitter"></span>Twitter<br><small>SMM</small></td>
+                <td>Oliver<br><span class="client-country">United States</span></td>
+                <td>Bootstrap v5.3+</td>
+                <td><span class="status pending">Pending</span></td>
+                <td>$495</td>
+            </tr>
+            <tr>
+                <td><span class="icon facebook"></span>Facebook<br><small>PPC</small></td>
+                <td>Emma<br><span class="client-country">United Kingdom</span></td>
+                <td>WordPress v6.3+</td>
+                <td><span class="status paid">Paid</span></td>
+                <td>$950</td>
+            </tr>
+            <tr>
+                <td><span class="icon github"></span>Github<br><small>PPC</small></td>
+                <td>Isabella<br><span class="client-country">Canada</span></td>
+                <td>React v18+</td>
+                <td><span class="status paused">Paused</span></td>
+                <td>$700</td>
+            </tr>
+            <tr>
+                <td><span class="icon youtube"></span>YouTube<br><small>SMM</small></td>
+                <td>William<br><span class="client-country">UAE</span></td>
+                <td>Vue v3+</td>
+                <td><span class="status active">Active</span></td>
+                <td>$875</td>
+            </tr>
+            <tr>
+                <td><span class="icon google"></span>Google<br><small>SEM</small></td>
+                <td>Preston<br><span class="client-country">Australia</span></td>
+                <td>Svelte v4+</td>
+                <td><span class="status closed">Closed</span></td>
+                <td>$1230</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
